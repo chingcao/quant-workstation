@@ -11,6 +11,7 @@
 - `outputs/sample_macro_plot.png` is generated successfully
 - `flows/sample_macro_flow.py` runs successfully when localhost bypasses proxy settings
 - bridge sample CSV ingests into processed Parquet successfully
+- the shared workbook `Risk_Parity.xlsm` extracts into `data/processed/parallels_risk_parity_history.parquet`
 - pytest passes for both the macro pipeline and the bridge ingestion path
 - Ruff checks pass for the tracked project files
 - Black check passes for the tracked Python files

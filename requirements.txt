@@ -17,3 +17,4 @@ scikit-learn
 statsmodels
 sqlalchemy
 psycopg2-binary
+openpyxl
